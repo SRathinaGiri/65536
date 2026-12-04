@@ -1,0 +1,11 @@
+{
+  "appId": "com.srathinagiri.reverse65536",
+  "appName": "65536",
+  "webDir": "www",
+  "backgroundColor": "#090d16",
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  }
+}
